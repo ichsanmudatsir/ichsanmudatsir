@@ -10,7 +10,7 @@ I work on vision for roads and traffic: lane detection, road damage segmentation
 
 | Project | What it is |
 |---|---|
-| [Road and lane marking segmentation](https://github.com/ichsanmudatsir/road-pothole-segmentation-deeplabv3plus) | DeepLabV3+ with CBAM, SE, ECA and Feature Cross Attention, on road images from Makassar |
+| [Road and lane marking segmentation](https://github.com/ichsanmudatsir/lane-marking-segmentation-deeplabv3plus) | DeepLabV3+ with CBAM, SE, ECA and Feature Cross Attention, on road images from Makassar |
 | [Lane departure detection](https://github.com/ichsanmudatsir/lane-departure-detection-unet-fca) | U-Net with Feature Cross Attention on Comma2k19-LD (code, as research assistant) |
 | [Underwater waste classification](https://github.com/ichsanmudatsir/underwater-waste-classification-cnn-vit) | Hybrid ResNet-18 and Vision Transformer (code, as research assistant) |
 | [Dapur Mbok Karmi](https://github.com/ichsanmudatsir/dapur-mbok-karmi) | Live [ordering website](https://warungmbokkarmi.github.io) with delivery fees and WhatsApp checkout |
