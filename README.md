@@ -4,7 +4,7 @@ Computer vision and deep learning researcher, currently an M.Sc. student in Info
 
 I work on vision for roads and traffic: lane detection, road damage segmentation, and vehicle detection.
 
-[LinkedIn](https://www.linkedin.com/in/ichsan-mudatsir-0a2302284) · [ORCID](https://orcid.org/0009-0002-9658-6634) · [Email](mailto:ichsanmudatsir@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ichsan-mudatsir-0a2302284) · [ORCID](https://orcid.org/0009-0002-9658-6634)
 
 ## Projects
 
